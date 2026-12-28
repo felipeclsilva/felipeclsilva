@@ -1,10 +1,10 @@
-[![](https://capsule-render.vercel.app/api?type=waving&color=FA7900&height=220&section=header&text=Felipe%20Clemente&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Front-End%20%E2%80%A2%20JavaScript&descAlignY=53&descAlign=64)](https://github.com/felipeclsilva)
+[![](https://capsule-render.vercel.app/api?type=waving&color=FA7900CC&height=220&section=header&text=Felipe%20Clemente&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Front-End%20%E2%80%A2%20JavaScript&descAlignY=53&descAlign=64)](https://github.com/felipeclsilva)
 
-### Felipe Clemente da Silva
+# Felipe Clemente da Silva
 
 ## Sobre mim
 
-Sou **Desenvolvedor Front-End** com experiência em **JavaScript**, focado na criação de interfaces modernas, performáticas e centradas no usuário.
+Sou **Desenvolvedor Front-end** com experiência em **JavaScript**, focado na criação de interfaces modernas, performáticas e centradas no usuário.
 
 Gosto de transformar ideias em produtos reais, sempre com atenção à qualidade do código, organização e boas práticas de desenvolvimento.
 
@@ -42,4 +42,4 @@ Gosto de transformar ideias em produtos reais, sempre com atenção à qualidade
   </a>
 </p>
 
-[![](https://capsule-render.vercel.app/api?type=waving&color=FA7900&height=120&section=footer)](https://github.com/felipeclsilva)
+[![](https://capsule-render.vercel.app/api?type=waving&color=FA7900CC&height=120&section=footer)](https://github.com/felipeclsilva)
